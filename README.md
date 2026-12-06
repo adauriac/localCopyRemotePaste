@@ -4,7 +4,7 @@ Select text with the mouse on a desktop machine (**X**, running XFCE / X11) and 
 
 ## Use case
 
-The author works with two computers on the same LAN:
+Two computers are connected to the same LAN. Computer T is short of memory, so it runs no X server and is used only through text consoles. Computer X runs an X server and is used to browse the web. You want to select text in the browser on X with the mouse and paste it, with the mouse, into a terminal on T.
 
 - **X** runs XFCE: a full graphical desktop with a mouse, where text can be selected and copied as usual.
 - **T** has no graphical environment at all, only text terminals on Linux consoles (with a mouse).
