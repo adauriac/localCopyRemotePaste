@@ -1,0 +1,1 @@
+sudo sysctl dev.tty.legacy_tiocsti=1
